@@ -1,5 +1,6 @@
 package com.ghostmode.launcher
 
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
